@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#25363c">
+  <meta name="description" content="Portfolio of Prince Jumong, a student learning web development.">
+  <title>PJ's Portfolio</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="ju.css">
+  <script src="pj.js"></script>
+</head>
+
+<body>
+
+
+  <aside class="sidebar">
+    <div class="brand-box">
+      <a href="#home" class="brand">Prince Jumong</a>
+
+      <p class="brand-tag">Student and beginner web developer</p>
+    </div>
+
+    <button type="button" class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks">
+      Menu
+    </button>
+
+    <nav aria-label="Main">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">My Skills</a></li>
+        <li><a href="#projects">My Projects</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+      </ul>
+    </nav>
+
+    <p class="sidebar-footer">&copy; <span class="year">2026</span> Prince Jumong</p>
+  </aside>
+
+  <main class="main">
+
+
+    <section id="home" class="section">
+      <div class="hero-panel">
+        <p class="hero-hello">Hi, I'm</p>
+        <h1>Prince Jumong</h1>
+        <p class="hero-text">
+          I'm a student who loves to play games and doomscroll. This is my portfolio, where you can see a little sneak
+          peek of who I am, what skills I have, and the projects i'm working on.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="button">See my projects</a>
+          <a href="#contact" class="button button-light">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I am currently a second-year college student,
+        And I'm still figuring out the program I'm taking.
+      </p>
+      <p>
+        My goal is to find and figure out what I really love the most
+        And just see my self happy about it.
+      </p>
+    </section>
+
+
+    <section id="skills" class="section">
+      <h2>My Skills</h2>
+      <ul class="skills-list" id="skillsList"></ul>
+      <noscript>
+        <p>Please turn on JavaScript to see my skills.</p>
+      </noscript>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>My Projects</h2>
+      <div class="projects-grid" id="projectsList"></div>
+      <noscript>
+        <p>Please turn on JavaScript to see my projects.</p>
+      </noscript>
+    </section>
+
+
+    <section id="contact" class="section">
+      <h2>Contact Me</h2>
+      <p>Dm and contact me in here.</p>
+      <a href="mailto:princedelacruz804@gmail.com" class="contact-email">princedelacruz804@gmail.com</a>
+      <ul class="contact-links">
+        <li><a href="https://github.com/pjmdlc" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </section>
+
+
+    <footer class="site-footer">
+      <p>&copy; <span class="year">2026</span> PJ</p>
+    </footer>
+
+  </main>
+
+</body>
+
+</html>
